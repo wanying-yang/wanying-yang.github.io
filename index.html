@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wanying Yang | Applied ML & Data Science</title><meta name="description" content="Wanying Yang uses a foundation in statistics, machine learning and data science to solve meaningful real-world problems."><style>
+:root{--ink:#20231e;--muted:#656b5d;--paper:#f8f7f2;--line:#d4d6ce;--burgundy:#6c233e;--green:#c7d8a6;--blue:#d6e4ed;--rosy:#f4d4d9;--white:#fff;--max:1120px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "Inter","Avenir Next",Arial,sans-serif}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--burgundy)}a:focus-visible,summary:focus-visible{outline:3px solid var(--burgundy);outline-offset:4px}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}header{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);background:#f8f7f2f5;backdrop-filter:blur(12px)}nav{display:flex;justify-content:space-between;align-items:center;padding:17px 0;gap:20px}.brand{font-family:Georgia,serif;font-size:22px;font-weight:bold;letter-spacing:-.05em;text-decoration:none;white-space:nowrap}.links{display:flex;gap:28px;align-items:center}.links a{font-size:14px;text-decoration:none;font-weight:650}.contact-nav{border:1px solid var(--ink);padding:6px 15px;border-radius:25px}.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:750;color:var(--burgundy)}h1,h2,h3{font-family:Georgia,serif;line-height:1.1;letter-spacing:-.042em;margin:0}h1{font-size:clamp(60px,10vw,130px);max-width:900px;font-weight:500}h2{font-size:clamp(36px,5vw,62px);font-weight:500}h3{font-size:clamp(27px,3vw,38px);font-weight:500}p{margin:0 0 14px}.hero{padding:86px 0 62px}.hero-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px;gap:16px}.availability{border:1px solid var(--line);border-radius:24px;padding:5px 13px;font-size:13px;white-space:nowrap}.hero h1 span{display:block;color:var(--burgundy)}.hero-content{display:grid;grid-template-columns:1.15fr .85fr;margin-top:30px;gap:48px;align-items:end}.hero-copy{font-size:clamp(19px,2.1vw,25px);line-height:1.45;max-width:670px}.hero-meta{border-left:1px solid var(--line);padding-left:28px}.hero-meta strong{display:block;font-size:17px}.hero-meta p{font-size:15px;color:var(--muted);margin:4px 0 14px}.btn{display:inline-block;padding:10px 20px;border:1px solid var(--ink);border-radius:4px;font-weight:700;text-decoration:none;font-size:15px;transition:background .18s,color .18s}.btn.primary{background:var(--burgundy);border-color:var(--burgundy);color:var(--white)}.btn.primary:hover{background:var(--ink);border-color:var(--ink)}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}.meta-bar{border-block:1px solid var(--line);padding:16px 0;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}.section{padding:72px 0}.section-head{display:flex;justify-content:space-between;gap:35px;align-items:end;margin-bottom:32px}.section-head p{max-width:400px;color:var(--muted);margin-bottom:0}.project{display:grid;grid-template-columns:1fr 1fr;gap:34px;padding:30px 0;border-top:1px solid var(--line);align-items:start}.project:last-child{border-bottom:1px solid var(--line)}.project-visual{min-height:285px;display:flex;flex-direction:column;justify-content:space-between;padding:26px;border-radius:2px;overflow:hidden;position:relative}.project-visual.green{background:var(--green)}.project-visual.blue{background:var(--blue)}.project-visual.rose{background:var(--rosy)}.project-visual .label{font-size:13px;text-transform:uppercase;letter-spacing:.09em;font-weight:750}.metric{font:500 clamp(48px,7vw,82px)/1 Georgia,serif;letter-spacing:-.07em}.metric-desc{font-size:15px;color:var(--ink);line-height:1.4}.visual-diagram{display:flex;align-items:center;gap:10px;margin:25px 0}.node{padding:10px 13px;border:1px solid #516050;border-radius:10px;font-size:14px;text-align:center;background:#ffffff50;flex:1;font-weight:650}.connector{flex:0 0 18px;height:1px;background:#516050}.visual-foot{font-size:13px;color:#42483b;padding-top:12px;border-top:1px solid #2223}.project-content .eyebrow{margin:0 0 10px}.project-content p{margin:12px 0}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:15px 0}.tag{border:1px solid var(--line);font-size:13px;padding:4px 9px;border-radius:3px;color:var(--muted)}dl{margin:18px 0;display:grid;grid-template-columns:94px 1fr;gap:9px 12px}dt{font-size:14px;font-weight:750;color:var(--burgundy)}dd{margin:0;font-size:15px;line-height:1.55}details{border-top:1px solid var(--line);padding:12px 0 0;margin-top:18px}summary{cursor:pointer;font-weight:700;font-size:15px}details p{font-size:15px;color:var(--muted)}.experience{background:#eeeee6;border-block:1px solid var(--line)}.experience-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px}.entry{padding:20px 0;border-top:1px solid #c8cbbf}.entry h3{font-size:25px}.entry .date{color:var(--muted);font-size:14px;margin:6px 0}.entry p{font-size:15px;line-height:1.65}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.skill{border-top:1px solid var(--line);padding:20px 0}.skill h3{font-size:24px;margin-bottom:10px}.skill p{color:var(--muted);margin-bottom:0}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.about-text p{font-size:18px;line-height:1.7}.personal{border:1px solid var(--line);display:flex;margin-top:20px;gap:15px;flex-wrap:wrap;padding:12px 16px;align-items:center;font-size:14px}.personal span{color:var(--muted)}.contact{padding:56px 0;background:var(--burgundy);color:var(--white)}.contact .eyebrow{color:var(--rosy)}.contact p{margin-top:14px;max-width:550px;color:#f7e8ec}.contact a{color:var(--white)}.contact .btn{border-color:var(--white);background:var(--white);color:var(--burgundy)}footer{padding:18px 0;font-size:13px;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.skip{position:absolute;left:-500px;top:0}.skip:focus{left:12px;top:12px;z-index:20;background:white;padding:8px} @media(max-width:800px){.wrap{width:calc(100% - 36px)}.links{gap:14px}.links a{font-size:13px}.hero{padding:58px 0 35px}.hero-content,.project,.experience-grid,.about-grid{grid-template-columns:1fr;gap:22px}.hero-meta{border-left:0;border-top:1px solid var(--line);padding:17px 0 0}.section{padding:48px 0}.section-head{display:block}.section-head p{margin-top:12px}.project-visual{min-height:240px}.skills{grid-template-columns:1fr;gap:0}}@media(max-width:490px){nav{align-items:flex-start}.brand{font-size:19px}.links{gap:10px;flex-wrap:wrap;justify-content:end}.contact-nav{padding:0;border:0}.hero-top{align-items:start;flex-direction:column;gap:8px}.hero h1{font-size:clamp(50px,14vw,78px)}.project-visual{padding:18px}.node{padding:7px;font-size:12px}.connector{flex-basis:8px}.visual-diagram{gap:5px}dl{grid-template-columns:1fr;gap:4px}dd{margin-bottom:8px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* SS27 womenswear-inspired color study: jewel tones, sugary pastels,
+   mustard and chocolate. Original portfolio layout & copy are unchanged. */
+:root{
+  --ink:#3b2b28;--muted:#5f514f;--paper:#fbf5e9;--line:#c7b3a6;
+  --burgundy:#97264f;--green:#9ed3b4;--blue:#c5d9f0;--rosy:#f3a9ce;
+  --white:#fffaf0;--lilac:#d9c8ed;--mustard:#d7ab35;--butter:#f7e4a0;
+  --jade:#16745e;--cobalt:#294c8f;--chocolate:#3b2b28;--peach:#efd1b7
+}
+header{background:var(--chocolate);color:var(--white);border-bottom:0}
+header a:hover{color:var(--butter)}
+header a:focus-visible{outline-color:var(--butter)}
+.contact-nav{border-color:var(--butter);color:var(--butter)}
+.hero{background:var(--lilac);margin-top:24px;padding:65px clamp(20px,4.7vw,58px) 49px;border-top:9px solid var(--mustard)}
+.hero h1 span{color:var(--burgundy)}
+.hero .availability{background:var(--butter);border-color:var(--chocolate);color:var(--chocolate)}
+.hero-meta{border-color:#af9fc4}
+.hero-meta p{color:#544764}
+.hero .btn.primary{background:var(--jade);border-color:var(--jade);color:var(--white)}
+.hero .btn.primary:hover{background:var(--chocolate);border-color:var(--chocolate)}
+.hero .btn:not(.primary){background:var(--butter);border-color:var(--chocolate)}
+.hero .btn:not(.primary):hover{background:var(--chocolate);color:var(--white)}
+.meta-bar{background:var(--butter);border:0;padding:15px 20px;color:var(--chocolate);margin-top:9px}
+.project-visual{border-radius:0}
+.project-visual.green{background:var(--green);border-top:7px solid var(--jade)}
+.project-visual.green .metric{color:#174c3f}
+.project-visual.green .node{background:var(--butter);border-color:#48614b}
+.project-visual.blue{background:var(--blue);border-top:7px solid var(--cobalt)}
+.project-visual.blue .metric{color:var(--cobalt)}
+.project-visual.blue .node{background:var(--lilac);border-color:var(--cobalt)}
+.project-visual.rose{background:var(--rosy);border-top:7px solid var(--burgundy)}
+.project-visual.rose .metric{color:#6b2544}
+.project-visual.rose .node{background:#b5ddc7;border-color:#5c544d}
+.visual-foot{color:var(--chocolate);border-color:#3b2b2855}
+.project-visual .connector{background:var(--chocolate)}
+.project:nth-of-type(1) .tag{background:#e0efe4;border-color:#b4d2c0;color:#294a3b}
+.project:nth-of-type(2) .tag{background:#e5ebf5;border-color:#b9c8df;color:#334773}
+.project:nth-of-type(3) .tag{background:#f8d9e9;border-color:#dfb2c9;color:#623047}
+.experience{background:#edf0d8;border-color:#c0c1a5}
+.entry{border-color:#c0c1a5}
+.skills .skill:nth-child(1){border-top:5px solid var(--jade)}
+.skills .skill:nth-child(2){border-top:5px solid var(--mustard)}
+.skills .skill:nth-child(3){border-top:5px solid var(--burgundy)}
+.personal{background:#f1dded;border-color:#ceb5d3}
+.contact{background:var(--chocolate);color:var(--white);border-top:9px solid var(--mustard)}
+.contact .eyebrow{color:var(--rosy)}
+.contact p{color:#f7e9d5}
+.contact .btn{background:var(--butter);color:var(--chocolate);border-color:var(--butter)}
+.contact .btn:hover{background:var(--rosy);color:var(--chocolate)}
+.contact a:focus-visible{outline-color:var(--white)}
+@media(max-width:800px){.hero{padding:36px 22px 26px;margin-top:15px}.meta-bar{padding:13px 16px}}
+@media(max-width:490px){.hero{padding:29px 16px 22px}.hero h1{font-size:clamp(44px,12vw,68px)}.meta-bar{gap:8px}.meta-bar span{display:block;width:100%}}
+
+/* Portfolio chapters: fewer elements in each view, with the SS27 palette. */
+html{scroll-padding-top:112px}
+body{min-height:100vh;display:flex;flex-direction:column}
+header{position:sticky;top:0}
+main{flex:1}
+header nav{gap:24px}
+.links{gap:10px}
+.links a{padding:8px 15px;border-radius:24px;transition:background .2s,color .2s}
+.links a[aria-current=page]{background:var(--butter);color:var(--chocolate)}
+.links a:hover:not([aria-current=page]){color:var(--butter);background:#ffffff11}
+.links .contact-nav{border:0}
+[data-view][hidden],.project[hidden]{display:none!important}
+[data-view].enter,.project.enter{animation:chapter-in .38s cubic-bezier(.2,.75,.22,1) both}
+@keyframes chapter-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+[data-view]{min-height:calc(100vh - 130px)}
+.hero.wrap{background:transparent;border:0;margin:0 auto;display:grid;grid-template-columns:1.65fr .75fr;align-items:center;gap:64px;padding:75px 0 85px;min-height:calc(100vh - 130px)}
+.home-copy .eyebrow{margin-bottom:28px}
+.home-copy h1{font-size:clamp(64px,7.25vw,112px);line-height:1.04}
+.home-copy .hero-copy{margin-top:30px;max-width:540px;font-size:23px;line-height:1.52}
+.home-copy .actions{margin-top:30px}
+.home-card{display:flex;flex-direction:column;gap:0;min-width:0}
+.home-card-top{height:98px;display:grid;grid-template-columns:1.3fr .7fr}
+.home-card-top span:first-child{background:var(--mustard)}
+.home-card-top span:last-child{background:var(--rosy)}
+.home-card-middle{padding:28px;background:var(--lilac)}
+.home-card-middle h2{font-size:26px;letter-spacing:-.035em;line-height:1.2;margin:14px 0 10px}
+.home-card-middle p{font-size:15px;line-height:1.55;margin:0}
+.home-card-bottom{height:92px;display:grid;grid-template-columns:.7fr 1.3fr}
+.home-card-bottom span:first-child{background:var(--jade)}
+.home-card-bottom span:last-child{background:var(--blue)}
+.home-card .availability{display:block;white-space:normal;border:0;width:fit-content;font-size:13px;background:var(--butter);margin-top:13px;padding:6px 12px}
+.chapter{padding:75px 0 84px}
+.chapter .section-head{margin-bottom:42px;align-items:start}
+.chapter .section-head p{max-width:300px}
+.project-tabs{display:flex;gap:12px;margin-bottom:34px;flex-wrap:wrap}
+.project-tabs a{padding:9px 18px;font-weight:650;text-decoration:none;border:1px solid var(--line);background:transparent;transition:background .2s,color .2s,border-color .2s;border-radius:3px;line-height:1.35}
+.project-tabs a[data-project=research][aria-current=true]{background:var(--green);border-color:var(--jade)}
+.project-tabs a[data-project=salary][aria-current=true]{background:var(--blue);border-color:var(--cobalt)}
+.project-tabs a[data-project=homecheck][aria-current=true]{background:var(--rosy);border-color:var(--burgundy)}
+.project-tabs a:hover{border-color:var(--chocolate)}
+.project{border-top:0!important;border-bottom:0!important;gap:58px;align-items:center;padding:0 0 20px}
+.project-visual{min-height:315px;padding:27px}
+.project-content h3{font-size:clamp(34px,4vw,52px)}
+.project-content p{max-width:500px;font-size:18px;line-height:1.6;margin:16px 0}
+.project-content .tags{margin:22px 0 25px}
+.project-content details{padding-top:14px}
+.project-content details summary{color:var(--burgundy)}
+.project-content details p{font-size:15px}
+.project-content details h4{margin:20px 0 3px;font-size:14px;color:var(--ink)}
+.project-impact{font-size:16px;margin:23px 0;font-weight:650;color:var(--ink)}
+.project details dl{padding-top:4px}
+.experience{background:transparent;border:0;padding-bottom:22px}
+.experience-grid{gap:60px}
+.entry{padding:22px 0;border-color:var(--line)}
+.entry:last-child{border-bottom:1px solid var(--line)}
+.entry h3{font-size:25px}
+.entry .date{margin:6px 0 13px}
+.entry details p{font-size:15px;padding-top:8px}
+.toolkit{padding-top:36px}
+.toolkit details{margin-top:0;border:0}
+.toolkit details summary{padding:13px 0;font:500 27px/1.25 Georgia,serif;letter-spacing:-.035em}
+.toolkit .skills{margin-top:14px}
+.about-grid{gap:70px;align-items:center}
+.about-grid h2{font-size:clamp(44px,5.6vw,72px)}
+.about-text p{font-size:20px;line-height:1.7}
+.about-text details p{font-size:16px}
+.personal{background:transparent;margin-top:34px}
+.about-color{height:11px;margin-top:32px;background:linear-gradient(90deg,var(--mustard) 0 25%,var(--rosy) 25% 50%,var(--jade) 50% 75%,var(--lilac) 75% 100%)}
+.contact.chapter{border-top:0;margin-top:35px;padding:75px clamp(22px,5vw,60px);min-height:470px;color:var(--white);background:var(--chocolate)}
+.contact .wrap{width:100%}
+.contact p{font-size:19px;max-width:490px}
+footer{border-top:1px solid var(--line);margin-top:auto}
+@media(max-width:800px){header nav{align-items:center;gap:13px}.links{gap:4px}.links a{padding:7px 10px}.hero.wrap{grid-template-columns:1fr;gap:38px;min-height:auto;padding:58px 0 62px}.home-copy h1{font-size:clamp(56px,11vw,88px)}.home-copy .hero-copy{font-size:20px}.home-card{max-width:420px}.home-card-top,.home-card-bottom{height:45px}.home-card-middle{padding:23px}.chapter{padding:48px 0 60px;min-height:auto}.project{gap:27px;align-items:start}.project-visual{min-height:270px}.project-tabs{gap:7px;margin-bottom:26px}.project-tabs a{font-size:14px;padding:8px 13px}.experience-grid,.about-grid{gap:30px}.toolkit{padding-top:20px}.contact.chapter{min-height:340px;margin-top:18px}}
+@media(max-width:490px){header nav{display:block;padding:14px 0 9px}.brand{font-size:21px;display:block;margin-bottom:7px}.links{justify-content:space-between;gap:1px;flex-wrap:nowrap}.links a{font-size:12px;padding:7px 8px}.hero.wrap{padding-top:46px}.home-copy h1{font-size:clamp(52px,12vw,72px)}.home-copy .eyebrow{font-size:12px;line-height:1.6;margin-bottom:22px}.home-copy .hero-copy{margin-top:22px}.project-visual{padding:18px}.chapter .section-head{margin-bottom:25px}.project-tabs a{font-size:13px;padding:7px 10px}.contact.chapter{padding:44px 24px;min-height:300px}}
+@media(prefers-reduced-motion:reduce){[data-view].enter,.project.enter{animation:none!important}}
+
+/* Homepage portrait: keep the original photo as the visual centerpiece. */
+.home-card{position:relative;isolation:isolate}
+.home-card-top{height:12px}
+.home-card-bottom{height:12px}
+.home-card-middle{padding:19px 22px 20px}
+.home-card-middle h2{font-size:24px;margin:8px 0}
+.home-card-middle .availability{margin-top:10px}
+.profile-picture{margin:0;background:var(--lilac);overflow:hidden;aspect-ratio:1.13/1}
+.profile-picture img{display:block;width:100%;height:100%;object-fit:cover;object-position:55% 36%}
+@media(min-width:801px){.hero.wrap{grid-template-columns:1.47fr .78fr;gap:76px;padding-top:56px;padding-bottom:68px}.home-card{max-width:420px;justify-self:end;width:100%}}
+@media(max-width:800px){.home-card{width:min(100%,420px)}.home-card-top,.home-card-bottom{height:10px}}
+
+/* Softer silhouette: rounded editorial shapes rather than sharp blocks. */
+.home-card{gap:13px;overflow:visible}
+.home-card-top{height:8px;max-width:136px;align-self:center;width:100%;gap:7px;border-radius:999px;overflow:hidden}
+.home-card-top span{border-radius:999px}
+.home-card-bottom{display:none}
+.profile-picture{border-radius:48% 48% 28px 28px / 34% 34% 28px 28px;overflow:hidden;background:transparent}
+.home-card-middle{border-radius:26px;padding:21px 24px}
+.btn{border-radius:999px;padding:11px 22px}
+.project-tabs a{border-radius:999px;padding:10px 20px}
+.project-visual{border-radius:32px;overflow:hidden}
+.project-visual.green{border:1px solid #80bda1}
+.project-visual.blue{border:1px solid #91b1d5}
+.project-visual.rose{border:1px solid #e090b5}
+.project-visual .node{border-radius:22px}
+.project-visual .connector{border-radius:999px}
+.project-content .tag,.tag{border-radius:999px;padding:5px 12px}
+.personal{border-radius:24px}
+.about-color{border-radius:999px}
+.contact.chapter{border-radius:32px;border-top:0;overflow:hidden}
+@media(max-width:800px){.home-card-top{height:7px}.home-card-middle{border-radius:22px}.profile-picture{border-bottom-left-radius:24px;border-bottom-right-radius:24px}.project-visual,.contact.chapter{border-radius:24px}.project-tabs a{padding:8px 13px}}
+
+/* Wanying's final color direction: lilac, yellow, pink and brown.
+   Existing class names are retained for project navigation. */
+:root{
+ --green:#f7e4a0;--jade:#654533;--blue:#d9c8ed;--cobalt:#654073;
+ --ink:#3b2b28;--muted:#68524e;--line:#c7b3a6
+}
+.hero .btn.primary{background:var(--chocolate);border-color:var(--chocolate);color:var(--white)}
+.hero .btn.primary:hover{background:var(--burgundy);border-color:var(--burgundy)}
+.home-card-bottom span:first-child{background:var(--burgundy)}
+.home-card-bottom span:last-child{background:var(--lilac)}
+.project-visual.green{background:var(--butter);border:1px solid #d9be70}
+.project-visual.green .metric{color:var(--chocolate)}
+.project-visual.green .node{background:var(--rosy);border-color:#b76f98}
+.project-visual.blue{background:var(--lilac);border:1px solid #b9a6d4}
+.project-visual.blue .metric{color:#654073}
+.project-visual.blue .node{background:var(--butter);border-color:#ac944f}
+.project-visual.rose{background:var(--rosy);border:1px solid #e090b5}
+.project-visual.rose .metric{color:#6b2544}
+.project-visual.rose .node{background:var(--lilac);border-color:#a891c5}
+.project-tabs a[data-project=research][aria-current=true]{background:var(--butter);border-color:#c5a54a}
+.project-tabs a[data-project=salary][aria-current=true]{background:var(--lilac);border-color:#a891c5}
+.project-tabs a[data-project=homecheck][aria-current=true]{background:var(--rosy);border-color:var(--burgundy)}
+.project:nth-of-type(1) .tag{background:#fbefc7;border-color:#dbc584;color:#634b25}
+.project:nth-of-type(2) .tag{background:#eee5f7;border-color:#cebee3;color:#5b436b}
+.project:nth-of-type(3) .tag{background:#f8d9e9;border-color:#dfb2c9;color:#623047}
+.experience{background:transparent;border-color:var(--line)}
+.skills .skill:nth-child(1){border-top-color:var(--burgundy)}
+.skills .skill:nth-child(2){border-top-color:var(--mustard)}
+.skills .skill:nth-child(3){border-top-color:var(--cobalt)}
+.about-color{background:linear-gradient(90deg,var(--mustard) 0 25%,var(--rosy) 25% 50%,var(--chocolate) 50% 75%,var(--lilac) 75% 100%)}
+
+/* Jewel embroidery, inspired by the scattered beaded embellishments on a jacket.
+   Decorative, non-interactive, individually placed rather than tiled behind text. */
+.jewel-scatter{pointer-events:none;user-select:none}
+.jewel{display:block;position:absolute;width:var(--size,60px);height:auto;transform:rotate(var(--tilt,0deg));filter:drop-shadow(1px 3px 2px #5c352726)}
+.hero.wrap{position:relative;isolation:isolate}
+.home-jewels{position:absolute;inset:0;z-index:0;overflow:hidden}
+.home-copy,.home-card{position:relative;z-index:1}
+@media(min-width:801px){
+ .hero.wrap{padding-top:91px;padding-bottom:93px}
+ .home-jewels .jewel-1{left:6%;top:10px;--size:63px;--tilt:-18deg}
+ .home-jewels .jewel-2{left:36%;top:24px;--size:48px;--tilt:19deg}
+ .home-jewels .jewel-3{left:61%;top:7px;--size:69px;--tilt:-12deg}
+ .home-jewels .jewel-4{left:63%;top:52%;--size:57px;--tilt:21deg}
+ .home-jewels .jewel-5{left:18%;bottom:8px;--size:69px;--tilt:-27deg}
+ .home-jewels .jewel-6{left:48%;bottom:19px;--size:49px;--tilt:13deg}
+ .home-jewels .jewel-7{right:5%;bottom:6px;--size:63px;--tilt:-10deg}
+ #work .section-head{position:relative;min-height:98px}
+ .work-jewels{position:absolute;right:0;top:-25px;width:55%;height:120px}
+ .work-jewels .jewel-1{left:5%;top:16px;--size:68px;--tilt:-21deg}
+ .work-jewels .jewel-2{left:33%;top:0;--size:77px;--tilt:10deg}
+ .work-jewels .jewel-3{left:62%;top:39px;--size:47px;--tilt:-17deg}
+ .work-jewels .jewel-4{right:1%;top:4px;--size:61px;--tilt:16deg}
+ .experience-jewels,.about-jewels{position:relative;height:240px;max-width:340px;margin-top:34px}
+ .experience-jewels .jewel-1,.about-jewels .jewel-1{left:3%;top:9px;--size:79px;--tilt:-17deg}
+ .experience-jewels .jewel-2,.about-jewels .jewel-2{left:49%;top:34px;--size:65px;--tilt:16deg}
+ .experience-jewels .jewel-3,.about-jewels .jewel-3{left:29%;top:116px;--size:85px;--tilt:-8deg}
+ .experience-jewels .jewel-4,.about-jewels .jewel-4{right:0;top:140px;--size:56px;--tilt:18deg}
+ .experience-jewels .jewel-5,.about-jewels .jewel-5{left:0;top:182px;--size:46px;--tilt:25deg}
+ .contact.chapter{position:relative}
+ .contact.chapter .wrap{position:relative;z-index:1;max-width:100%;padding-right:32%}
+ .contact-jewels{position:absolute;right:5%;top:13%;width:26%;height:72%}
+ .contact-jewels .jewel-1{left:9%;top:0;--size:92px;--tilt:-18deg}
+ .contact-jewels .jewel-2{right:3%;top:25%;--size:78px;--tilt:21deg}
+ .contact-jewels .jewel-3{left:0;bottom:15%;--size:64px;--tilt:6deg}
+ .contact-jewels .jewel-4{right:24%;bottom:0;--size:64px;--tilt:-23deg}
+}
+@media(min-width:801px) and (max-width:1000px){.home-jewels .jewel-4{display:none}.work-jewels{width:48%}.work-jewels .jewel{max-width:55px}.contact-jewels .jewel{max-width:66px}}
+@media(max-width:800px){
+ .hero.wrap{padding-top:100px;padding-bottom:82px}
+ .home-jewels .jewel-1{left:3%;top:7px;--size:58px;--tilt:-16deg}
+ .home-jewels .jewel-2{left:40%;top:14px;--size:46px;--tilt:20deg}
+ .home-jewels .jewel-3{right:2%;top:5px;--size:61px;--tilt:-10deg}
+ .home-jewels .jewel-4,.home-jewels .jewel-6{display:none}
+ .home-jewels .jewel-5{left:20%;bottom:7px;--size:49px;--tilt:-23deg}
+ .home-jewels .jewel-7{right:17%;bottom:4px;--size:59px;--tilt:15deg}
+ .work-jewels,.experience-jewels,.about-jewels,.contact-jewels{position:relative;height:86px;width:100%;margin:12px 0 0}
+ .jewel-scatter:not(.home-jewels) .jewel-1{left:3%;top:2px;--size:55px;--tilt:-16deg}
+ .jewel-scatter:not(.home-jewels) .jewel-2{left:33%;top:8px;--size:49px;--tilt:17deg}
+ .jewel-scatter:not(.home-jewels) .jewel-3{left:58%;top:0;--size:62px;--tilt:-13deg}
+ .jewel-scatter:not(.home-jewels) .jewel-4{right:2%;top:15px;--size:42px;--tilt:10deg}
+ .jewel-scatter:not(.home-jewels) .jewel-5{display:none}
+ .contact-jewels{margin-top:32px}
+}
+
+/* Playful fabric appliqués — green and saturated colors live only in these details. */
+.jewel {filter:drop-shadow(1px 2px 1px #5c35271a)}
+@media(min-width:801px){
+ .home-jewels .jewel-1{--size:87px;left:5%;top:5px;--tilt:-17deg}
+ .home-jewels .jewel-2{--size:65px;left:35%;top:21px;--tilt:18deg}
+ .home-jewels .jewel-3{--size:81px;left:60%;top:6px;--tilt:-19deg}
+ .home-jewels .jewel-4{--size:72px;left:61%;top:50%;--tilt:13deg}
+ .home-jewels .jewel-5{--size:79px;left:18%;bottom:4px;--tilt:-18deg}
+ .home-jewels .jewel-6{--size:70px;left:48%;bottom:5px;--tilt:17deg}
+ .home-jewels .jewel-7{--size:87px;right:4%;bottom:1px;--tilt:13deg}
+ .work-jewels .jewel-1{--size:83px;top:17px}
+ .work-jewels .jewel-2{--size:95px;top:-6px}
+ .work-jewels .jewel-3{--size:65px;top:43px}
+ .work-jewels .jewel-4{--size:86px;top:3px}
+ .experience-jewels,.about-jewels{height:282px}
+ .experience-jewels .jewel-1,.about-jewels .jewel-1{--size:100px}
+ .experience-jewels .jewel-2,.about-jewels .jewel-2{--size:85px}
+ .experience-jewels .jewel-3,.about-jewels .jewel-3{--size:100px;top:130px}
+ .experience-jewels .jewel-4,.about-jewels .jewel-4{--size:74px;top:175px}
+ .experience-jewels .jewel-5,.about-jewels .jewel-5{--size:63px;top:210px}
+ .contact-jewels .jewel-1{--size:106px}
+ .contact-jewels .jewel-2{--size:100px}
+ .contact-jewels .jewel-3{--size:86px}
+ .contact-jewels .jewel-4{--size:86px}
+}
+@media(min-width:801px) and (max-width:1000px){.work-jewels .jewel{max-width:65px}.contact-jewels .jewel{max-width:76px}}
+@media(max-width:800px){
+ .hero.wrap{padding-top:110px;padding-bottom:97px}
+ .home-jewels .jewel-1{--size:75px;top:4px}
+ .home-jewels .jewel-2{--size:60px;top:19px}
+ .home-jewels .jewel-3{--size:73px;top:6px}
+ .home-jewels .jewel-5{--size:67px;bottom:4px}
+ .home-jewels .jewel-7{--size:78px;bottom:2px}
+ .work-jewels,.experience-jewels,.about-jewels,.contact-jewels{height:96px}
+ .jewel-scatter:not(.home-jewels) .jewel-1{--size:67px}
+ .jewel-scatter:not(.home-jewels) .jewel-2{--size:62px}
+ .jewel-scatter:not(.home-jewels) .jewel-3{--size:73px}
+ .jewel-scatter:not(.home-jewels) .jewel-4{--size:56px}
+}
+@media(max-width:360px){.jewel-scatter:not(.home-jewels) .jewel{max-width:56px}}
+/* Keep the summary card beside the start of the longer research story. */
+#research:has(details[open]){align-items:start}
+</style></head><body><a class="skip" href="#main">Skip to content</a><header><nav class="wrap" aria-label="Main navigation"><a class="brand" href="#home">Wanying Yang</a><div class="links"><a data-nav="home" href="#home">Home</a><a data-nav="work" href="#work">Work</a><a data-nav="experience" href="#experience">Experience</a><a data-nav="about" href="#about">About</a><a data-nav="contact" href="#contact">Contact</a></div></nav></header><main id="main"><div data-view="home" id="home"><section class="hero wrap"><div class="jewel-scatter home-jewels" aria-hidden="true"><img class="jewel jewel-1" src="assets/applique-plume.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-2" src="assets/applique-butterfly.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-3" src="assets/applique-bloom.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-4" src="assets/applique-ribbons.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-5" src="assets/applique-fan.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-6" src="assets/applique-sprig.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-7" src="assets/applique-bow.svg" alt="" aria-hidden="true" draggable="false"></div><div class="home-copy"><div class="eyebrow">Statistics · Applied machine learning · Data science</div><h1>Data with<span>purpose.</span></h1><p class="hero-copy">Hi, I’m Wanying. With a background in statistics, economics and data science, I use data and technology to make life better.</p><div class="actions"><a class="btn primary" href="#work">Explore my work</a><a class="btn" href="#contact">Get in touch</a></div></div><aside class="home-card" aria-label="Education and internship availability"><div class="home-card-top" aria-hidden="true"><span></span><span></span></div><figure class="profile-picture"><img src="assets/profile-wanying.jpg" alt="Wanying Yang outdoors on a sunny day" width="1400" height="1050" fetchpriority="high"></figure><div class="home-card-middle"><div class="eyebrow">Currently at</div><h2>University of Pennsylvania</h2><p>M.S.E. Data Science &amp; Artificial Intelligence<br>Philadelphia · May 2028</p><span class="availability">Seeking Summer 2027 internships</span></div><div class="home-card-bottom" aria-hidden="true"><span></span><span></span></div></aside></section></div><div data-view="work" id="work"><section class="chapter wrap"><div class="section-head"><div><div class="eyebrow">Selected work</div><h2>Data in action.</h2></div><div class="jewel-scatter work-jewels" aria-hidden="true"><img class="jewel jewel-1" src="assets/applique-patch.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-2" src="assets/applique-peacock.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-3" src="assets/applique-cherries.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-4" src="assets/applique-comet.svg" alt="" aria-hidden="true" draggable="false"></div></div><nav class="project-tabs" aria-label="Choose a project"><a data-project="research" href="#research">Sensor ML research</a><a data-project="salary" href="#salary">Salary modeling</a><a data-project="homecheck" href="#homecheck">Philly HomeCheck</a></nav><article class="project" id="research"><div class="project-visual green"><div class="label">Hydroacoustic classification</div><div><div class="metric">94%</div><div class="metric-desc">Balanced accuracy · best-performing 2D CNN</div></div><div class="visual-diagram" aria-label="Workflow: acoustic signals, spectrograms, CNN classification"><div class="node">Acoustic<br>signals</div><i class="connector"></i><div class="node">Spectrograms<br>400 bands</div><i class="connector"></i><div class="node">CNN<br>classifier</div></div><div class="visual-foot">Workflow schematic · University of Toronto research</div></div><div class="project-content"><div class="eyebrow">ML research · May–Aug 2026</div><h3>Listening to lakes</h3><p>Can we identify fish species without catching them? I used deep learning on underwater acoustic data to support less intrusive monitoring of Lake Champlain.</p><div class="tags"><span class="tag">R</span><span class="tag">TensorFlow</span><span class="tag">CNN / RNN</span><span class="tag">Signal processing</span></div><div class="project-impact">18% relative improvement in minority-class classification accuracy.</div><details><summary>Read case study</summary>
+<h4>The problem</h4><p>Environmental researchers need to distinguish fish species to understand population dynamics and monitor aquatic ecosystems. Traditional net sampling requires capturing fish. Hydroacoustic surveys can observe free-swimming fish, but an echo alone does not tell researchers which species produced it. Our research investigated whether machine learning could distinguish Alewife and Rainbow Smelt using the acoustic signals.</p>
+<h4>From signals to model-ready data</h4><p>I preprocessed and explored more than 150,000 wideband hydroacoustic observations in R, transforming acoustic signals into spectrograms spanning 400 frequency bands. The representation captures how the strength of reflected sound varies across frequencies, allowing neural networks to learn patterns that may distinguish species.</p>
+<h4>Choosing the model</h4><p>I designed and compared 1D convolutional, 2D convolutional and recurrent neural network classifiers using cross-validation and hyperparameter tuning. I tested different ways to learn from the signal: local frequency patterns, two-dimensional spectrogram patterns, and sequential relationships. The 2D CNN achieved the highest balanced accuracy.</p>
+<h4>Making the model work for both species</h4><p>One species was underrepresented, so overall accuracy could conceal poor detection of that class. I investigated inverse-frequency class weighting, decision-threshold tuning, undersampling and bagging ensembles. Balanced accuracy, the average of the two species' correct-classification rates, gave a more meaningful way to evaluate the models.</p>
+<h4>Results and impact</h4><p>The best 2D CNN achieved 94% balanced accuracy, and experiments addressing class imbalance produced an 18% relative improvement in minority-class classification accuracy. These results demonstrate the potential of acoustic classification to help researchers interpret fish surveys more efficiently and reduce dependence on repeated physical sampling. Further validation on independent survey data is needed before operational use.</p>
+<h4>Research context</h4><p>University of Toronto, Department of Statistical Sciences · Supervised research assistantship, May–August 2026. R, TensorFlow, signal processing, model selection and imbalanced classification.</p>
+</details></div></article><article class="project" id="salary"><div class="project-visual blue"><div class="label">U.S. tech labor market</div><div><div class="metric">70,834</div><div class="metric-desc">Job postings after cleaning</div></div><div class="visual-diagram" aria-label="Workflow: job postings, engineered features, model comparison"><div class="node">Job<br>postings</div><i class="connector"></i><div class="node">Feature<br>engineering</div><i class="connector"></i><div class="node">OLS · RF<br>· MLP</div></div><div class="visual-foot">Workflow schematic · Penn group project</div></div><div class="project-content"><div class="eyebrow">Applied ML · Oct–Dec 2026</div><h3>Making tech salaries more transparent</h3><p>Analyzed U.S. tech job postings to help job seekers understand salary expectations and which skill sets are associated with higher pay.</p><div class="tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">NMF</span><span class="tag">Regression</span></div><div class="project-impact">Nine skill categories engineered from 150 frequent tags.</div><details><summary>Read case study</summary><dl><dt>Problem</dt><dd>Job seekers need clearer information about salary expectations and the skills valued by employers.</dd><dt>My work</dt><dd>Cleaned postings, integrated state cost-of-living data, engineered nine skill-category features, and grouped near-duplicate listings to reduce leakage risk.</dd><dt>Outcome</dt><dd>Our team compared OLS, random forest and MLP models using RMSE and estimated AI-related salary differences from model predictions.</dd></dl><h4>How we made the analysis actionable</h4><p>We grouped 150 frequent skill tags using non-negative matrix factorization and compared predicted salaries with and without AI-related skills while holding other job features fixed. These are model-based associations, not causal effects.</p></details></div></article><article class="project" id="homecheck"><div class="project-visual rose"><div class="label">Philadelphia property intelligence</div><div><div class="metric">583k+</div><div class="metric-desc">Property parcels linked to public records</div></div><div class="visual-diagram" aria-label="Workflow: public records, spatial database, property report"><div class="node">Public<br>datasets</div><i class="connector"></i><div class="node">PostGIS<br>database</div><i class="connector"></i><div class="node">Property<br>report</div></div><div class="visual-foot">Architecture schematic · Philly HomeCheck</div></div><div class="project-content"><div class="eyebrow">Full-stack application · Sept–Dec 2026</div><h3>Philly HomeCheck</h3><p>Brought scattered property, safety and transit data together to help Philadelphia renters and homebuyers make more informed housing decisions.</p><div class="tags"><span class="tag">React</span><span class="tag">Node.js / Express</span><span class="tag">PostgreSQL / PostGIS</span><span class="tag">AWS RDS</span></div><div class="project-impact">Two slowest team-benchmarked queries improved to under 0.25 seconds each.</div><details><summary>Read case study</summary><dl><dt>Problem</dt><dd>People deciding where to live face scattered public records about a property's condition, safety and access to transit.</dd><dt>My work</dt><dd>Co-built the app and helped implement and optimize spatial SQL queries; used Codex to explore interface designs and prototype a simpler user flow.</dd><dt>Outcome</dt><dd>In team benchmarks, two slow queries improved from 20–24 seconds to under 0.25 seconds each.</dd></dl><h4>How we improved performance</h4><p>We integrated four public datasets, used spatial queries to connect nearby crimes and transit stops, and applied indexing, query rewrites and materialized views to improve response times.</p></details></div></article></section></div><div data-view="experience" id="experience"><section class="experience section"><div class="wrap experience-grid"><div><div class="eyebrow">Industry &amp; education</div><h2>Experience</h2><div class="jewel-scatter experience-jewels" aria-hidden="true"><img class="jewel jewel-1" src="assets/applique-gingko.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-2" src="assets/applique-dragonfly.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-3" src="assets/applique-koi.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-4" src="assets/applique-pomegranate.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-5" src="assets/applique-shell.svg" alt="" aria-hidden="true" draggable="false"></div></div><div><article class="entry"><h3>Research Assistant · Machine Learning</h3><div class="date">University of Toronto · May–Aug 2026</div><p>Deep learning to support fish species monitoring and ecological research.</p><details><summary>More about my research</summary><p>Designed and evaluated deep learning models on hydroacoustic sensor data, with an emphasis on robust classification and class imbalance.</p><a href="#research">Explore the research project</a></details></article><article class="entry"><h3>Customer Experience Analyst Intern</h3><div class="date">Interac Corp. · Sept 2024–Apr 2025</div><p>Used transaction data to help product teams identify friction and make customers’ journeys smoother.</p><details><summary>See impact and technical work</summary><p>Applied PCA and DBSCAN to 100,000+ transaction logs to uncover high-friction customer journeys, contributing to an 8% increase in a customer experience metric. Built 10+ dashboards to help product and operations leaders understand integration friction; automated data collection, reducing manual effort by approximately 30%.</p></details></article><article class="entry"><h3>Education</h3><div class="date">University of Pennsylvania · Aug 2026–May 2028 (expected)</div><p>Master of Science in Engineering, Data Science &amp; Artificial Intelligence</p><div class="date">University of Toronto · Sept 2022–Jun 2026</div><p>Honors B.S., Statistical Science and Economics · GPA 3.83/4.00</p></article></div></div></section><section class="wrap toolkit"><div class="eyebrow">Technical toolkit</div><details><summary>Explore my technical skills</summary><div class="skills"><div class="skill"><h3>Model &amp; evaluate</h3><p>Python, R, PyTorch, TensorFlow, scikit-learn, neural networks, model validation, signal processing and forecasting.</p></div><div class="skill"><h3>Build &amp; deliver</h3><p>SQL, C, JavaScript, React, Node.js, PostgreSQL, PostGIS, AWS, Azure, GitHub and AI-assisted development.</p></div><div class="skill"><h3>Understand &amp; communicate</h3><p>Feature engineering, exploratory analysis, product metrics, data visualization, stakeholder collaboration and translating findings into decisions.</p></div></div></details></section></div><div data-view="about" id="about"><section class="chapter wrap"><div class="about-grid"><div><div class="eyebrow">Beyond the résumé</div><h2>Why I work with data.</h2><div class="jewel-scatter about-jewels" aria-hidden="true"><img class="jewel jewel-1" src="assets/applique-tulip.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-2" src="assets/applique-heart.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-3" src="assets/applique-swallow.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-4" src="assets/applique-paisley.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-5" src="assets/applique-orchid.svg" alt="" aria-hidden="true" draggable="false"></div></div><div class="about-text"><p>My foundation is in statistics and economics, and at Penn I’m building on it through data science, machine learning and software engineering. I believe technology should ultimately make life better.</p><details><summary>More about my perspective</summary><p>The common thread in my work is turning data into something useful: better environmental monitoring, clearer salary information, informed housing decisions and smoother customer journeys. I’m especially curious about how technology can improve health, fitness and everyday life.</p></details><div class="personal"><strong>Outside work</strong><span>Strength training</span><span>Hip-hop dancing</span><span>Fashion &amp; design</span></div></div></div><div class="about-color" aria-hidden="true"></div></section></div><div data-view="contact" id="contact"><section class="contact chapter wrap"><div class="wrap"><div class="eyebrow">Contact</div><h2>Let's build something useful.</h2><p>I'm looking for Summer 2027 opportunities to apply my data and technical skills to problems that matter to people.</p><a class="btn" href="mailto:yangwa15@engineering.upenn.edu">Email me</a></div><div class="jewel-scatter contact-jewels" aria-hidden="true"><img class="jewel jewel-1" src="assets/applique-burst.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-2" src="assets/applique-tassel.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-3" src="assets/applique-beetle.svg" alt="" aria-hidden="true" draggable="false"><img class="jewel jewel-4" src="assets/applique-crescent.svg" alt="" aria-hidden="true" draggable="false"></div></section></div></main><footer><div class="wrap"><span>© 2026 Wanying Yang</span><a href="#home">Home</a></div></footer><script>(()=>{
+  const views = [...document.querySelectorAll('[data-view]')];
+  const projects = [...document.querySelectorAll('.project[id]')];
+  const projectIDs = projects.map(p=>p.id);
+  const mainLinks = [...document.querySelectorAll('.links a[data-nav]')];
+  const projectLinks = [...document.querySelectorAll('.project-tabs a[data-project]')];
+  const sections = views.map(v=>v.dataset.view);
+  let activeView = '', activeProject = 'research';
+  const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function route(hash, focus=false){
+    const key=hash.replace(/^#/,'');
+    const nextView=projectIDs.includes(key)?'work':sections.includes(key)?key:'home';
+    const nextProject=projectIDs.includes(key)?key:activeProject;
+    const changed=nextView!==activeView, projectChanged=nextProject!==activeProject;
+    activeView=nextView;activeProject=nextProject;
+    for(const view of views){
+      const on=view.dataset.view===activeView;
+      view.hidden=!on;
+      if(changed){view.classList.remove('enter');if(on&&!reduceMotion.matches){void view.offsetWidth;view.classList.add('enter');}}
+    }
+    mainLinks.forEach(a=>{if(a.dataset.nav===activeView)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    for(const project of projects){
+      const on=project.id===activeProject;
+      project.hidden=!on;
+      if(projectChanged||changed){project.classList.remove('enter');if(on&&nextView==='work'&&!reduceMotion.matches){void project.offsetWidth;project.classList.add('enter');}}
+    }
+    projectLinks.forEach(a=>{if(a.dataset.project===activeProject)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+    if(changed||projectChanged){
+      window.scrollTo({top:0,behavior:'instant'});
+      if(focus){
+        const target=nextView==='work'&&projectChanged?document.querySelector('#'+activeProject+' h3'):views.find(v=>v.dataset.view===nextView)?.querySelector('h1,h2');
+        if(target){target.tabIndex=-1;target.focus({preventScroll:true});}
+      }
+    }
+  }
+  document.addEventListener('click',event=>{
+    const a=event.target.closest('a[href^="#"]');
+    if(!a||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+    const href=a.getAttribute('href');if(href==='#main')return;
+    const key=href.slice(1);
+    if(!sections.includes(key)&&!projectIDs.includes(key))return;
+    event.preventDefault();
+    if(location.hash!==href)history.pushState({},'',href);
+    route(href,true);
+  });
+  window.addEventListener('popstate',()=>route(location.hash));
+  window.addEventListener('hashchange',()=>route(location.hash));
+  route(location.hash);
+})();</script></body></html>
